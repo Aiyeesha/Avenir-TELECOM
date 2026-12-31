@@ -14,8 +14,8 @@
         <img src="logo.png" alt="Avenir Telecom Logo" class="logo">
         <!-- Web-to-Lead Form -->
         <form action="https://webto.salesforce.com/servlet/servlet.WebToLead?encoding=UTF-8" method="POST">
-            <!-- Organization ID -->
-            <input type="hidden" name="oid" value="00Dd20000050oEs">
+            <!-- Organization ID: replace with your own (Setup > Company Information) -->
+            <input type="hidden" name="oid" value="YOUR_ORG_ID">
             <!-- Return URL -->
             <input type="hidden" name="retURL" value="http://www.avenir-telecom.com/form">
 
@@ -49,10 +49,10 @@
                 <input id="company" maxlength="40" name="company" type="text" required>
             </div>
 
-            <!-- Offer -->
+            <!-- Offer: replace the name with the ID of your own Lead custom field -->
             <div class="form-row">
                 <label for="offer">Offer:</label>
-                <input id="offer" maxlength="100" name="00Nd2000004Ns67" type="text">
+                <input id="offer" maxlength="100" name="YOUR_OFFER_FIELD_ID" type="text">
             </div>
 
             <!-- Submit Button -->

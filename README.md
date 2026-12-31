@@ -41,7 +41,7 @@ scripts/         # Exemples Apex anonyme et SOQL
 - **Export SFTP** : l'envoi est simulé.
 - **Purge** : la suppression est directe, sans journal d'audit. À ne pas planifier dans une org contenant de vraies données.
 - **Notifications** : un e-mail est envoyé par lead, dans une boucle ; à regrouper pour de gros volumes.
-- **Tests Apex** : `OpportunityPDFHelperTest` appelle une méthode renommée depuis et ne compile pas en l'état ; `LeadNotificationHelperTest` vérifie seulement l'absence d'erreur.
+- **Tests Apex** : `LeadNotificationHelperTest` vérifie seulement l'absence d'erreur.
 - **Outillage JavaScript** : le test du composant est encore le modèle généré, et la configuration ESLint est à migrer vers le format d'ESLint 9.
 
 ### Explorer le projet
@@ -66,7 +66,7 @@ sf org login web --alias avenir-dev
 sf project deploy start --source-dir force-app/main/default/triggers --target-org avenir-dev --dry-run
 ```
 
-Pour utiliser le formulaire, remplacez dans `Form/form.html` l'identifiant d'org (`oid`), le champ personnalisé de l'offre et l'adresse de retour (`retURL`) par les vôtres.
+Pour utiliser le formulaire, remplacez dans `Form/form.html` les valeurs d'exemple `YOUR_ORG_ID` et `YOUR_OFFER_FIELD_ID`, ainsi que l'adresse de retour (`retURL`), par les vôtres.
 
 ### Autrice
 
@@ -111,7 +111,7 @@ scripts/         # Anonymous Apex and SOQL samples
 - **SFTP export**: the upload is simulated.
 - **Purge**: records are deleted directly, with no audit log. Do not schedule it in an org that holds real data.
 - **Notifications**: one email is sent per lead, inside a loop; they should be grouped for large volumes.
-- **Apex tests**: `OpportunityPDFHelperTest` calls a method that has since been renamed and does not compile as is; `LeadNotificationHelperTest` only checks that no error occurs.
+- **Apex tests**: `LeadNotificationHelperTest` only checks that no error occurs.
 - **JavaScript tooling**: the component's test is still the generated template, and the ESLint configuration needs migrating to the ESLint 9 format.
 
 ### Explore the project
@@ -136,7 +136,7 @@ sf org login web --alias avenir-dev
 sf project deploy start --source-dir force-app/main/default/triggers --target-org avenir-dev --dry-run
 ```
 
-To use the form, replace the org ID (`oid`), the custom offer field and the return address (`retURL`) in `Form/form.html` with your own.
+To use the form, in `Form/form.html`, replace the sample values `YOUR_ORG_ID` and `YOUR_OFFER_FIELD_ID`, and the return address (`retURL`), with your own.
 
 ### Author
 
